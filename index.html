@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco BDN | Sistema Bancário Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Cabeçalho Principal -->
+        <header class="main-header">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <img src="logo.png" alt="Logo Banco BDN" style="width: 60px; height: 60px; object-fit: contain;">
+                </div>
+                <div class="logo-text">
+                    <div class="logo-title">BANCO BDN</div>
+                    <div class="logo-subtitle">Seu Futuro Financeiro Começa Aqui</div>
+                </div>
+            </div>
+
+            <div id="user-info-header" class="user-info hidden">
+                <div class="user-avatar" id="user-avatar">JS</div>
+                <div>
+                    <div id="user-name">João Silva</div>
+                    <div id="user-cpf" style="font-size: 0.8rem;">CPF: 123.456.789-00</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <!-- Página de Boas-Vindas -->
+            <div id="tela-boas-vindas" class="screen fade-in">
+                <div class="welcome-hero">
+                    <div class="welcome-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h1 class="welcome-title">Banco BDN</h1>
+                    <p class="welcome-subtitle">
+                        Mais do que um banco, uma parceria para sua vida financeira.
+                        Oferecemos soluções completas com a flexibilidade de escolher o cartão ideal para você.
+                    </p>
+
+                    <div class="button-group">
+                        <button id="btn-conhecer-mais" class="btn btn-primary btn-lg">
+                            <i class="fas fa-info-circle"></i> Conhecer Mais
+                        </button>
+                        <button id="btn-criar-conta-inicial" class="btn btn-success btn-lg">
+                            <i class="fas fa-user-plus"></i> Criar Minha Conta
+                        </button>
+                    </div>
+                </div>
+
+                <div class="screen-body">
+                    <h2 style="text-align: center; color: var(--secondary-blue); margin-bottom: 2rem;">
+                        Escolha o cartão perfeito para seu estilo
+                    </h2>
+
+                    <div class="card-options"
+                        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 2rem 0;">
+                        <div class="card-option"
+                            style="background: linear-gradient(135deg, #001F3F 0%, #0466c8 100%); border-radius: 20px; padding: 2rem; color: white; text-align: center;">
+                            <div class="card-option-icon" style="font-size: 3rem; margin-bottom: 1rem;">
+                                <i class="fas fa-credit-card"></i>
+                            </div>
+                            <h3 style="color: var(--accent-gold); margin-bottom: 1rem;">Cartão Físico</h3>
+                            <p style="opacity: 0.9; margin-bottom: 1.5rem;">Receba em casa e use em qualquer
+                                estabelecimento</p>
+                            <ul style="text-align: left; margin-bottom: 2rem; padding-left: 1rem;">
+                                <li style="margin-bottom: 0.5rem;">✓ Aceito em todo o Brasil</li>
+                                <li style="margin-bottom: 0.5rem;">✓ Seguro contra fraudes</li>
+                                <li style="margin-bottom: 0.5rem;">✓ Entrega grátis em 7 dias</li>
+                            </ul>
+                        </div>
+
+                        <div class="card-option"
+                            style="background: linear-gradient(135deg, #2c3e50 0%, #4a6491 100%); border-radius: 20px; padding: 2rem; color: white; text-align: center;">
+                            <div class="card-option-icon" style="font-size: 3rem; margin-bottom: 1rem;">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3 style="color: var(--accent-silver); margin-bottom: 1rem;">Cartão Digital</h3>
+                            <p style="opacity: 0.9; margin-bottom: 1.5rem;">Imediato, seguro e perfeito para compras
+                                online</p>
+                            <ul style="text-align: left; margin-bottom: 2rem; padding-left: 1rem;">
+                                <li style="margin-bottom: 0.5rem;">✓ Disponível instantaneamente</li>
+                                <li style="margin-bottom: 0.5rem;">✓ Ideal para compras online</li>
+                                <li style="margin-bottom: 0.5rem;">✓ Mais seguro contra clonagem</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h2 style="text-align: center; color: var(--secondary-blue); margin-bottom: 2rem;">
+                        Por que milhões escolhem o Banco BDN?
+                    </h2>
+
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3 class="feature-title">Segurança Total</h3>
+                            <p class="feature-description">
+                                Suas transações protegidas com criptografia de ponta e monitoramento 24/7.
+                                Seguro contra fraudes incluso.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h3 class="feature-title">Rapidez e Praticidade</h3>
+                            <p class="feature-description">
+                                Conta aberta em minutos. Cartão digital imediato ou físico em até 7 dias.
+                                Tudo pelo celular.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-percentage"></i>
+                            </div>
+                            <h3 class="feature-title">Sem Tarifas Escondidas</h3>
+                            <p class="feature-description">
+                                Zero mensalidade. Zero anuidade. Zero tarifa para serviços essenciais.
+                                Só paga pelo que usar.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3 class="feature-title">Investimentos Inteligentes</h3>
+                            <p class="feature-description">
+                                A partir de R$ 1,00. Diversas opções para fazer seu dinheiro render mais.
+                                Consultoria gratuita.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="cta-section">
+                        <h3 class="cta-title">Abra sua conta em apenas 3 minutos!</h3>
+                        <p class="cta-description">
+                            Documento e celular em mãos. Sem burocracia, sem filas, sem complicação.
+                            Escolha entre cartão físico ou digital.
+                        </p>
+
+                        <div
+                            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
+                            <div
+                                style="text-align: center; padding: 1.5rem; background: white; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                                <div style="font-size: 2.5rem; color: var(--accent-gold); margin-bottom: 1rem;">
+                                    <i class="fas fa-user-plus"></i>
+                                </div>
+                                <h4 style="color: var(--secondary-blue);">Crie sua Conta</h4>
+                                <p style="color: #666; font-size: 0.9rem;">Preencha seus dados pessoais de forma rápida
+                                    e segura</p>
+                            </div>
+
+                            <div
+                                style="text-align: center; padding: 1.5rem; background: white; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                                <div style="font-size: 2.5rem; color: var(--accent-gold); margin-bottom: 1rem;">
+                                    <i class="fas fa-credit-card"></i>
+                                </div>
+                                <h4 style="color: var(--secondary-blue);">Escolha seu Cartão</h4>
+                                <p style="color: #666; font-size: 0.9rem;">Selecione entre cartão físico ou digital
+                                    conforme sua necessidade</p>
+                            </div>
+
+                            <div
+                                style="text-align: center; padding: 1.5rem; background: white; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                                <div style="font-size: 2.5rem; color: var(--accent-gold); margin-bottom: 1rem;">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <h4 style="color: var(--secondary-blue);">Comece a Usar</h4>
+                                <p style="color: #666; font-size: 0.9rem;">Acesse todos os serviços e faça sua primeira
+                                    transação</p>
+                            </div>
+                        </div>
+
+                        <div class="button-group">
+                            <button id="btn-abrir-conta" class="btn btn-primary btn-lg">
+                                <i class="fas fa-rocket"></i> Quero Abrir Minha Conta
+                            </button>
+                            <button id="btn-acessar-conta-inicial" class="btn btn-secondary btn-lg">
+                                <i class="fas fa-sign-in-alt"></i> Já Sou Cliente BDN
+                            </button>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 3rem; text-align: center; color: #666; font-size: 0.9rem;">
+                        <i class="fas fa-lock"></i> Segurança garantida pelo Banco Central do Brasil
+                        <br>
+                        <i class="fas fa-shield-alt"></i> Seus dados protegidos com criptografia de última geração
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tela Sobre o Banco -->
+            <div id="tela-sobre-banco" class="screen hidden">
+                <div class="screen-header">
+                    <h1 class="screen-title">Sobre o Banco BDN</h1>
+                    <p class="screen-subtitle">Conheça nossa história, missão e valores</p>
+                </div>
+                <div class="screen-body">
+                    <div class="about-section">
+                        <div class="about-hero">
+                            <h2 class="about-title">Reinventando o futuro das finanças</h2>
+                            <p>O Banco BDN nasceu com a missão de transformar a relação das pessoas com o dinheiro</p>
+                        </div>
+
+                        <!-- Seção Nossa História - CORRIGIDA -->
+                        <div class="about-content">
+                            <div>
+                                <div class="img-placeholder large">
+                                    <img src="sede.png" alt="Sede do Banco BDN"
+                                        style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+                                </div>
+                            </div>
+                            <div class="about-text">
+                                <h3>Nossa História</h3>
+                                <p>Fundado em 2010, o Banco BDN surgiu como uma fintech pioneira no Brasil, com o
+                                    objetivo de desburocratizar os serviços financeiros e oferecer uma experiência
+                                    digital completa.</p>
+                                <p>Hoje, somos um dos bancos digitais que mais crescem no país, com mais de 5 milhões de
+                                    clientes e uma carteira de produtos que vai da conta corrente tradicional a
+                                    investimentos sofisticados.</p>
+                                <p>Inspirado em modelos como o Nubank, revolucionamos o mercado com transparência,
+                                    tecnologia e atendimento humanizado.</p>
+                            </div>
+                        </div>
+
+                        <!-- Seção Nossa Missão - CORRIGIDA -->
+                        <div class="about-content">
+                            <div class="about-text">
+                                <h3>Nossa Missão</h3>
+                                <p>Simplificar a vida financeira das pessoas, oferecendo serviços bancários acessíveis,
+                                    transparentes e inovadores.</p>
+                                <p>Queremos que todos tenham controle sobre seu dinheiro, sem tarifas abusivas ou letras
+                                    miúdas.</p>
+
+                                <h3 style="margin-top: 2rem;">Visão</h3>
+                                <p>Ser o banco digital mais confiável e inovador da América Latina, reconhecido pela
+                                    excelência no atendimento e pela transformação positiva que causa na vida dos
+                                    clientes.</p>
+                            </div>
+                            <div>
+                                <div class="img-placeholder large">
+                                    <img src="equipe.png" alt="Equipe BDN"
+                                        style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- NOVA SEÇÃO: Nossos Cartões -->
+                        <div style="margin: 4rem 0;">
+                            <h2 style="text-align: center; color: var(--secondary-blue); margin-bottom: 2rem;">
+                                <i class="fas fa-credit-card"></i> Conheça Nossos Cartões
+                            </h2>
+
+                            <div
+                                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 2rem 0;">
+                                <div
+                                    style="background: linear-gradient(135deg, #001F3F 0%, #003366 100%); border-radius: 20px; padding: 2rem; color: white; text-align: center;">
+                                    <div style="font-size: 3rem; margin-bottom: 1rem;">
+                                        <i class="fas fa-credit-card"></i>
+                                    </div>
+                                    <h3 style="color: var(--accent-gold); margin-bottom: 1rem;">Cartão Físico BDN</h3>
+                                    <p style="opacity: 0.9; margin-bottom: 1.5rem;">Para quem prefere o tradicional e
+                                        seguro</p>
+                                    <ul style="text-align: left; margin-bottom: 2rem; padding-left: 1rem;">
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle"
+                                                style="color: var(--accent-gold);"></i> Aceito em todo o Brasil e
+                                            exterior</li>
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle"
+                                                style="color: var(--accent-gold);"></i> Seguro contra fraudes incluso
+                                        </li>
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle"
+                                                style="color: var(--accent-gold);"></i> Entrega grátis em até 7 dias
+                                        </li>
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle"
+                                                style="color: var(--accent-gold);"></i> Chip de segurança avançado</li>
+                                    </ul>
+                                    <div
+                                        style="background: rgba(212, 175, 55, 0.2); padding: 1rem; border-radius: 10px;">
+                                        <strong>Ideal para:</strong> Compras presenciais, saques em caixa eletrônico,
+                                        viagens
+                                    </div>
+                                </div>
+
+                                <div
+                                    style="background: linear-gradient(135deg, #2c3e50 0%, #4a6491 100%); border-radius: 20px; padding: 2rem; color: white; text-align: center;">
+                                    <div style="font-size: 3rem; margin-bottom: 1rem;">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                    <h3 style="color: var(--accent-silver); margin-bottom: 1rem;">Cartão Digital BDN
+                                    </h3>
+                                    <p style="opacity: 0.9; margin-bottom: 1.5rem;">Para quem busca praticidade e
+                                        segurança online</p>
+                                    <ul style="text-align: left; margin-bottom: 2rem; padding-left: 1rem;">
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle"
+                                                style="color: var(--accent-silver);"></i> Disponível imediatamente</li>
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle"
+                                                style="color: var(--accent-silver);"></i> Mais seguro contra clonagem
+                                        </li>
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle"
+                                                style="color: var(--accent-silver);"></i> Ideal para compras online</li>
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-check-circle"
+                                                style="color: var(--accent-silver);"></i> Pode ser bloqueado
+                                            instantaneamente</li>
+                                    </ul>
+                                    <div
+                                        style="background: rgba(192, 192, 192, 0.2); padding: 1rem; border-radius: 10px;">
+                                        <strong>Ideal para:</strong> Compras online, assinaturas digitais, serviços por
+                                        aplicativo
+                                    </div>
+                                </div>
+
+                                <div
+                                    style="background: linear-gradient(135deg, #0f3460 0%, #533483 100%); border-radius: 20px; padding: 2rem; color: white; text-align: center;">
+                                    <div style="font-size: 3rem; margin-bottom: 1rem;">
+                                        <i class="fas fa-gem"></i>
+                                    </div>
+                                    <h3 style="color: var(--accent-gold); margin-bottom: 1rem;">Dupla Proteção</h3>
+                                    <p style="opacity: 0.9; margin-bottom: 1.5rem;">Por que oferecemos ambas as opções?
+                                    </p>
+                                    <ul style="text-align: left; margin-bottom: 2rem; padding-left: 1rem;">
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-shield-alt"
+                                                style="color: var(--success-green);"></i>
+                                            <strong>Flexibilidade:</strong> Escolha o que melhor se adapta ao seu estilo
+                                        </li>
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-lock"
+                                                style="color: var(--success-green);"></i> <strong>Segurança:</strong>
+                                            Cada tipo tem proteções específicas</li>
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-bolt"
+                                                style="color: var(--success-green);"></i> <strong>Praticidade:</strong>
+                                            Use o digital agora, o físico chega em casa</li>
+                                        <li style="margin-bottom: 0.5rem;"><i class="fas fa-sync-alt"
+                                                style="color: var(--success-green);"></i>
+                                            <strong>Complementaridade:</strong> Ambos funcionam com a mesma conta
+                                        </li>
+                                    </ul>
+                                    <div
+                                        style="background: rgba(40, 167, 69, 0.2); padding: 1rem; border-radius: 10px;">
+                                        <strong>Vantagem BDN:</strong> Você pode ter os dois sem custo adicional!
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="margin-top: 3rem; text-align: center;">
+                                <h3 style="color: var(--secondary-blue); margin-bottom: 1rem;">Como funciona?</h3>
+                                <div
+                                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+                                    <div style="text-align: center;">
+                                        <div
+                                            style="width: 60px; height: 60px; background: var(--primary-blue); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-weight: bold;">
+                                            1</div>
+                                        <h4 style="color: var(--secondary-blue);">Escolha</h4>
+                                        <p style="color: #666; font-size: 0.9rem;">Selecione entre físico, digital ou
+                                            ambos durante o cadastro</p>
+                                    </div>
+
+                                    <div style="text-align: center;">
+                                        <div
+                                            style="width: 60px; height: 60px; background: var(--secondary-blue); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-weight: bold;">
+                                            2</div>
+                                        <h4 style="color: var(--secondary-blue);">Ativação</h4>
+                                        <p style="color: #666; font-size: 0.9rem;">Cartão digital fica disponível em
+                                            segundos</p>
+                                    </div>
+
+                                    <div style="text-align: center;">
+                                        <div
+                                            style="width: 60px; height: 60px; background: var(--accent-gold); color: var(--primary-blue); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-weight: bold;">
+                                            3</div>
+                                        <h4 style="color: var(--secondary-blue);">Entrega</h4>
+                                        <p style="color: #666; font-size: 0.9rem;">Cartão físico chega em sua casa em
+                                            até 7 dias</p>
+                                    </div>
+
+                                    <div style="text-align: center;">
+                                        <div
+                                            style="width: 60px; height: 60px; background: var(--success-green); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-weight: bold;">
+                                            4</div>
+                                        <h4 style="color: var(--secondary-blue);">Uso</h4>
+                                        <p style="color: #666; font-size: 0.9rem;">Use ambos simultaneamente com o mesmo
+                                            limite</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h3 style="text-align: center; color: var(--secondary-blue); margin: 3rem 0 1.5rem;">Nossos
+                            Valores</h3>
+
+                        <div class="values-grid">
+                            <div class="value-card">
+                                <div class="value-icon">
+                                    <i class="fas fa-user-shield"></i>
+                                </div>
+                                <h4>Transparência</h4>
+                                <p>Sem tarifas escondidas ou contratos confusos. Tudo claro desde o primeiro contato.
+                                </p>
+                            </div>
+
+                            <div class="value-card">
+                                <div class="value-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <h4>Foco no Cliente</h4>
+                                <p>Você no centro de tudo que fazemos. Seu sucesso é o nosso sucesso.</p>
+                            </div>
+
+                            <div class="value-card">
+                                <div class="value-icon">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <h4>Inovação</h4>
+                                <p>Estamos sempre buscando novas formas de melhorar sua experiência financeira.</p>
+                            </div>
+
+                            <div class="value-card">
+                                <div class="value-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <h4>Segurança</h4>
+                                <p>Proteção de dados e transações com as mais avançadas tecnologias do mercado.</p>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 3rem; text-align: center;">
+                            <h3 style="color: var(--secondary-blue); margin-bottom: 1rem;">Diferenciais BDN</h3>
+                            <div
+                                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+                                <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 10px;">
+                                    <div style="font-size: 2rem; color: var(--accent-gold); margin-bottom: 1rem;">
+                                        <i class="fas fa-percentage"></i>
+                                    </div>
+                                    <h4>Taxa Zero</h4>
+                                    <p>Conta sem tarifa de manutenção e saques gratuitos em toda a rede.</p>
+                                </div>
+
+                                <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 10px;">
+                                    <div style="font-size: 2rem; color: var(--accent-gold); margin-bottom: 1rem;">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                    <h4>App Completo</h4>
+                                    <p>Tudo que você precisa em um único aplicativo intuitivo e fácil de usar.</p>
+                                </div>
+
+                                <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 10px;">
+                                    <div style="font-size: 2rem; color: var(--accent-gold); margin-bottom: 1rem;">
+                                        <i class="fas fa-headset"></i>
+                                    </div>
+                                    <h4>Atendimento 24/7</h4>
+                                    <p>Suporte humano sempre disponível por chat, telefone ou e-mail.</p>
+                                </div>
+
+                                <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 10px;">
+                                    <div style="font-size: 2rem; color: var(--accent-gold); margin-bottom: 1rem;">
+                                        <i class="fas fa-credit-card"></i>
+                                    </div>
+                                    <h4>Cartão Flexível</h4>
+                                    <p>Escolha entre físico, digital ou ambos. Sem custo adicional.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- NOVA SEÇÃO: Segurança dos Cartões -->
+                        <div style="margin-top: 4rem; background: #f9fbfd; border-radius: 15px; padding: 2rem;">
+                            <h3 style="text-align: center; color: var(--secondary-blue); margin-bottom: 2rem;">
+                                <i class="fas fa-shield-alt"></i> Segurança em Primeiro Lugar
+                            </h3>
+
+                            <div
+                                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                                <div style="text-align: center;">
+                                    <div
+                                        style="width: 60px; height: 60px; background: var(--danger-red); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                                        <i class="fas fa-ban"></i>
+                                    </div>
+                                    <h4>Bloqueio Imediato</h4>
+                                    <p style="color: #666;">Bloqueie seu cartão digital ou físico a qualquer momento
+                                        pelo app</p>
+                                </div>
+
+                                <div style="text-align: center;">
+                                    <div
+                                        style="width: 60px; height: 60px; background: var(--warning-orange); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                                        <i class="fas fa-bell"></i>
+                                    </div>
+                                    <h4>Notificações em Tempo Real</h4>
+                                    <p style="color: #666;">Receba alertas de cada transação realizada com seus cartões
+                                    </p>
+                                </div>
+
+                                <div style="text-align: center;">
+                                    <div
+                                        style="width: 60px; height: 60px; background: var(--success-green); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                                        <i class="fas fa-fingerprint"></i>
+                                    </div>
+                                    <h4>Biometria</h4>
+                                    <p style="color: #666;">Autenticação por digital para compras e acesso ao app</p>
+                                </div>
+
+                                <div style="text-align: center;">
+                                    <div
+                                        style="width: 60px; height: 60px; background: var(--primary-blue); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                                        <i class="fas fa-lock"></i>
+                                    </div>
+                                    <h4>Criptografia</h4>
+                                    <p style="color: #666;">Todos os dados protegidos com criptografia de última geração
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div style="margin-top: 2rem; text-align: center; color: #666; font-size: 0.9rem;">
+                                <i class="fas fa-info-circle"></i> Seguimos todas as regulamentações do Banco Central do
+                                Brasil
+                            </div>
+                        </div>
+
+                        <!-- NOVA SEÇÃO: Depoimentos -->
+                        <div style="margin-top: 4rem;">
+                            <h3 style="text-align: center; color: var(--secondary-blue); margin-bottom: 2rem;">
+                                <i class="fas fa-comment-alt"></i> O que nossos clientes dizem
+                            </h3>
+
+                            <div
+                                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+                                <div
+                                    style="background: white; border-radius: 15px; padding: 1.5rem; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-left: 4px solid var(--accent-gold);">
+                                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                                        <div
+                                            style="width: 50px; height: 50px; background: var(--light-blue); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                                            MS</div>
+                                        <div>
+                                            <div style="font-weight: 600;">Maria Santos</div>
+                                            <div style="font-size: 0.85rem; color: #666;">Usuária há 2 anos</div>
+                                        </div>
+                                    </div>
+                                    <p style="color: #555; font-style: italic;">"Adorei poder escolher entre cartão
+                                        físico e digital. Uso o digital para compras online que é muito mais seguro, e o
+                                        físico para o dia a dia. A entrega foi super rápida!"</p>
+                                    <div style="margin-top: 1rem; color: var(--accent-gold);">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+
+                                <div
+                                    style="background: white; border-radius: 15px; padding: 1.5rem; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-left: 4px solid var(--secondary-blue);">
+                                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                                        <div
+                                            style="width: 50px; height: 50px; background: var(--light-blue); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                                            CR</div>
+                                        <div>
+                                            <div style="font-weight: 600;">Carlos Rodrigues</div>
+                                            <div style="font-size: 0.85rem; color: #666;">Usuário há 1 ano</div>
+                                        </div>
+                                    </div>
+                                    <p style="color: #555; font-style: italic;">"Como viajo muito a trabalho, o cartão
+                                        digital foi uma mão na roda. Consigo fazer compras online de qualquer lugar sem
+                                        me preocupar. Quando preciso do físico, também tenho essa opção."</p>
+                                    <div style="margin-top: 1rem; color: var(--accent-gold);">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                </div>
+
+                                <div
+                                    style="background: white; border-radius: 15px; padding: 1.5rem; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-left: 4px solid var(--success-green);">
+                                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                                        <div
+                                            style="width: 50px; height: 50px; background: var(--light-blue); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                                            AF</div>
+                                        <div>
+                                            <div style="font-weight: 600;">Ana Ferreira</div>
+                                            <div style="font-size: 0.85rem; color: #666;">Usuária há 6 meses</div>
+                                        </div>
+                                    </div>
+                                    <p style="color: #555; font-style: italic;">"A segurança é o que mais me
+                                        impressionou. Com o cartão digital, me sinto muito mais protegida em compras
+                                        online. E a opção de ter os dois sem pagar a mais é incrível!"</p>
+                                    <div style="margin-top: 1rem; color: var(--accent-gold);">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="button-group" style="margin-top: 3rem;">
+                            <button id="btn-voltar-sobre" class="btn btn-secondary">
+                                <i class="fas fa-arrow-left"></i> Voltar
+                            </button>
+                            <button id="btn-abrir-conta-sobre" class="btn btn-primary">
+                                <i class="fas fa-user-plus"></i> Abrir Conta
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tela Criar Conta -->
+            <div id="tela-criar-conta" class="screen hidden">
+                <div class="screen-header">
+                    <h1 class="screen-title">Criar Nova Conta</h1>
+                    <p class="screen-subtitle">Preencha os dados para criar sua conta bancária</p>
+                </div>
+                <div class="screen-body">
+                    <div class="alert alert-warning">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <div>Certifique-se de que todas as informações estejam corretas.</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="nome">Nome Completo</label>
+                        <input type="text" id="nome" class="form-control" placeholder="Digite seu nome completo">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="cpf-criar">CPF</label>
+                        <input type="text" id="cpf-criar" class="form-control"
+                            placeholder="Digite seu CPF (apenas números)">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="senha-criar">Senha</label>
+                        <input type="password" id="senha-criar" class="form-control"
+                            placeholder="Crie uma senha segura">
+                        <div style="font-size: 0.85rem; color: #6c757d; margin-top: 0.5rem;">
+                            <i class="fas fa-info-circle"></i> Use pelo menos 6 caracteres
+                        </div>
+                    </div>
+
+                    <!-- Opção de Tipo de Cartão -->
+                    <div class="form-group">
+                        <div style="margin-bottom: 1rem; font-weight: 600; color: var(--secondary-blue);">
+                            <i class="fas fa-credit-card"></i> Escolha o tipo de cartão:
+                        </div>
+
+                        <div style="display: flex; flex-direction: column; gap: 1rem;">
+                            <label
+                                style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: #f9fbfd; border-radius: 10px; border: 1px solid #e1e8f0; cursor: pointer;">
+                                <input type="radio" name="tipo-cartao" value="fisico"
+                                    style="width: 20px; height: 20px;">
+                                <div>
+                                    <div style="font-weight: 600; color: var(--secondary-blue);">Cartão Físico</div>
+                                    <div style="font-size: 0.9rem; color: #666;">
+                                        Receba em casa em até 7 dias úteis. Ideal para uso no dia a dia.
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label
+                                style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: #f9fbfd; border-radius: 10px; border: 1px solid #e1e8f0; cursor: pointer;">
+                                <input type="radio" name="tipo-cartao" value="digital" checked
+                                    style="width: 20px; height: 20px;">
+                                <div>
+                                    <div style="font-weight: 600; color: var(--secondary-blue);">Cartão Digital</div>
+                                    <div style="font-size: 0.9rem; color: #666;">
+                                        Disponível imediatamente após a aprovação. Perfeito para compras online.
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label
+                                style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: #f9fbfd; border-radius: 10px; border: 1px solid #e1e8f0; cursor: pointer;">
+                                <input type="radio" name="tipo-cartao" value="ambos" style="width: 20px; height: 20px;">
+                                <div>
+                                    <div style="font-weight: 600; color: var(--secondary-blue);">Ambos (Físico +
+                                        Digital)</div>
+                                    <div style="font-size: 0.9rem; color: #666;">
+                                        Tenha o cartão físico para uso presencial e digital para compras online.
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="button-group">
+                        <button id="btn-registrar" class="btn btn-success btn-full">
+                            <i class="fas fa-check-circle"></i> Criar Conta
+                        </button>
+                        <button id="btn-voltar-criar" class="btn btn-secondary btn-full">
+                            <i class="fas fa-arrow-left"></i> Voltar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tela Login -->
+            <div id="tela-login" class="screen hidden">
+                <div class="screen-header">
+                    <h1 class="screen-title">Acessar Conta</h1>
+                    <p class="screen-subtitle">Digite suas credenciais para acessar sua conta</p>
+                </div>
+                <div class="screen-body">
+                    <div class="form-group">
+                        <label class="form-label" for="cpf-login">CPF</label>
+                        <input type="text" id="cpf-login" class="form-control" placeholder="Digite seu CPF">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="senha-login">Senha</label>
+                        <input type="password" id="senha-login" class="form-control" placeholder="Digite sua senha">
+                    </div>
+
+                    <div class="button-group">
+                        <button id="btn-entrar" class="btn btn-primary btn-full">
+                            <i class="fas fa-sign-in-alt"></i> Entrar
+                        </button>
+                        <button id="btn-voltar-login" class="btn btn-secondary btn-full">
+                            <i class="fas fa-arrow-left"></i> Voltar
+                        </button>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 2rem; color: #6c757d; font-size: 0.9rem;">
+                        <i class="fas fa-lock"></i> Sua senha é criptografada e protegida
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tela Menu Banco -->
+            <div id="tela-menu-banco" class="screen hidden">
+                <div class="screen-header">
+                    <h1 class="screen-title">Painel do Cliente</h1>
+                    <p class="screen-subtitle" id="user-info-subtitle">Bem-vindo de volta</p>
+                </div>
+                <div class="screen-body">
+                    <!-- Saldo Atual -->
+                    <div class="balance-card">
+                        <div class="balance-label">Saldo Disponível</div>
+                        <div class="balance-amount" id="balance-amount">R$ 1.500,00</div>
+                        <div class="balance-details">
+                            <div>
+                                <div style="font-size: 0.9rem;">Conta Corrente</div>
+                                <div style="font-weight: 600;">****-4567</div>
+                            </div>
+                            <div>
+                                <div style="font-size: 0.9rem;">Agência</div>
+                                <div style="font-weight: 600;">001</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu de Operações -->
+                    <h3 style="color: var(--secondary-blue); margin-bottom: 1.5rem; text-align: center;">
+                        <i class="fas fa-bars"></i> Menu de Operações
+                    </h3>
+
+                    <div class="bank-menu">
+                        <div class="menu-card" data-action="ver-saldo">
+                            <div class="menu-icon">
+                                <i class="fas fa-wallet"></i>
+                            </div>
+                            <div class="menu-title">Ver Saldo</div>
+                        </div>
+
+                        <div class="menu-card" data-action="depositar">
+                            <div class="menu-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                            <div class="menu-title">Depositar</div>
+                        </div>
+
+                        <div class="menu-card" data-action="pagamentos">
+                            <div class="menu-icon">
+                                <i class="fas fa-hand-holding-usd"></i>
+                            </div>
+                            <div class="menu-title">Pagamentos</div>
+                        </div>
+
+                        <div class="menu-card" data-action="ver-extrato">
+                            <div class="menu-icon">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                            </div>
+                            <div class="menu-title">Ver Extrato</div>
+                        </div>
+
+                        <div class="menu-card" data-action="ver-historico">
+                            <div class="menu-icon">
+                                <i class="fas fa-history"></i>
+                            </div>
+                            <div class="menu-title">Histórico de Pagamentos</div>
+                        </div>
+
+                        <div class="menu-card" data-action="cartao-digital" id="cartao-menu-item">
+                            <div class="menu-icon">
+                                <i class="fas fa-credit-card"></i>
+                            </div>
+                            <div class="menu-title">Meus Cartões</div>
+                            <div class="card-badge" id="cartao-badge">Novo</div>
+                        </div>
+
+                        <div class="menu-card" data-action="investimentos">
+                            <div class="menu-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="menu-title">Investimentos</div>
+                        </div>
+
+                        <div class="menu-card" data-action="sair">
+                            <div class="menu-icon">
+                                <i class="fas fa-sign-out-alt"></i>
+                            </div>
+                            <div class="menu-title">Sair</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Rodapé -->
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div>
+                    <div style="font-weight: 600; margin-bottom: 0.5rem;">Banco BDN</div>
+                    <div style="font-size: 0.9rem; opacity: 0.8;">Sistema Bancário Digital</div>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Termos de Uso</a>
+                    <a href="#" class="footer-link">Política de Privacidade</a>
+                    <a href="#" class="footer-link">Contato</a>
+                </div>
+
+                <div style="font-size: 0.85rem; opacity: 0.7;">
+                    <i class="fas fa-phone"></i> 0800 123 4567
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal para Operações -->
+    <div id="modal-operacao" class="modal-overlay hidden">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-titulo">Operação</h2>
+                <button class="modal-close" id="btn-fechar-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="modal-conteudo">
+                <!-- Conteúdo será preenchido via JavaScript -->
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
